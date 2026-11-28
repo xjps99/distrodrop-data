@@ -34,6 +34,13 @@ Shared fixes are tested automatically and reviewed before they're added to `manu
 
 Prefer `page`, `folder`, `github` or `sourceforge` over `direct`: they keep working when a new version is released.
 
+## DistroDrop release signing key
+
+DistroDrop's release checksums are signed with this SSH key (also in the app's repo). Use `allowed_signers` with `ssh-keygen -Y verify`.
+
+`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILTgOBy8EspQCz9B6789IxTFdVJ/Uwi+1r/d+iZvwPvu releases@distrodrop`
+Fingerprint: `SHA256:7JAiY2+jmM8jZL70a8PViylhuyL05iFz4uvpx6kivDU`
+
 ## Credits
 
 Distribution details and popularity are compiled from [DistroWatch.com](https://distrowatch.com) with a polite weekly crawl. Logos are trademarks of their respective projects. Image metadata for some distributions comes from [osinfo-db](https://gitlab.com/libosinfo/osinfo-db) (GPL-2.0-or-later).
