@@ -1,0 +1,36 @@
+name: Download source fix
+description: Tell DistroDrop where to find a distro's downloads
+title: "Download source for "
+labels: ["link-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Fixes are tested automatically and reviewed before they reach other users.
+        A **download page, mirror folder, GitHub or SourceForge project** is better than a direct file link, because it keeps working after new releases.
+  - type: input
+    id: slug
+    attributes:
+      label: Distro ID
+      description: The DistroWatch ID, e.g. "pearos" (from distrowatch.com/table.php?distribution=pearos). The app fills this in.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Download address
+      description: Download page, mirror folder, GitHub/SourceForge project, or direct image link
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of address is it?
+      options: [page, folder, github, sourceforge, direct]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else, e.g. which edition you used
